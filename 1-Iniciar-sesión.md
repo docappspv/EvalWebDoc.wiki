@@ -1,6 +1,6 @@
 Ingrese a [https://evalweb.vpsnotas.com/](https://evalweb.vpsnotas.com/).
 
-Para entrar a la aplicación haga click en el botón *Haga click aquí para entrar*, seguido digite su email y clave asignada.
+Para entrar a la aplicación haga click en el botón **Haga click aquí para entrar**, seguido digite su email y clave asignada.
 
 ![image](https://user-images.githubusercontent.com/58488533/70353746-16551300-183c-11ea-91ee-ee00745054ba.png)
 
