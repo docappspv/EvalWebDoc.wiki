@@ -14,7 +14,7 @@ Diligencie los campos correspondientes a la información del estudiante, tenga e
 
 ![image](https://user-images.githubusercontent.com/58488533/70355433-15be7b80-1840-11ea-84e3-bbac5ae9b34d.png)
 
-Diligencie los campos correspondientes a la información de los padres del estudiante, tenga en cuenta que los correos de los padres deben ser diferentes. Seguido haga click en en el botón de **Guardar**.
+Diligencie los campos correspondientes a la información de los padres del estudiante, tenga en cuenta que los correos de los padres deben ser diferentes. Seguido haga click en en el botón de **Aceptar**.
 
 ![image](https://user-images.githubusercontent.com/58488533/70356663-e3fae400-1842-11ea-98a1-f22265dbbf57.png)
 
