@@ -1,4 +1,24 @@
-**3.1** Para revisar el listado de los estudiantes que importó de la App de Recaudo, haga click en botón de **Revisiones**, que se encuentra en el menú principal.
+**Asignar o cambiar ruta a un estudiante**
+
+Para asignar o cambiar la ruta a un estudiante, busque el estudiante (para buscar a un estudiante, diríjase en el menú a Buscar un estudiante) e ingrese a la pestaña de **Servicios**.
+
+Allí podrá asignar la ruta del estudiante, para ello en los campos **Tipo Ruta** y **Ruta AM** seleccione del listado la ruta del estudiante.
+
+Modifique los campos de **Dirección Recogida AM**, **Barrio Recogida AM**, **Dirección Llegada PM** y **Barrio Llegada PM**, únicamente si se recoge AM o se lleva PM al estudiante a una dirección diferente a la dirección de residencia registrado en el aplicativo.
+
+![imagen](https://user-images.githubusercontent.com/58488533/70752226-253a3a80-1d00-11ea-8a1e-17714bb3b065.png)
+
+**Revisar los recibos del estudiante**
+
+Busque a un estudiante e ingrese a la pestaña de **Recibos**.
+
+Allí encontrará un listado con los recibos que se han generado hasta la fecha al estudiante. Si el recibo ya ha sido pagado, en el campo **Fecha de Pago** se registrará al momento de importar desde la App de Recaudolos pagos realizados  la fecha en la que se pago el recibo. 
+
+![imagen](https://user-images.githubusercontent.com/58488533/70753114-0472e480-1d02-11ea-9bdb-f8981dc5d684.png)
+
+**Revisar el listado de estudiantes que han pagado el recibo de Ruta** 
+
+Para revisar el listado de los estudiantes que han pagado el recibo de Ruta, haga click en botón de **Revisiones**, que se encuentra en el menú principal.
 
 ![image](https://user-images.githubusercontent.com/58488533/70719092-5ba39580-1cbf-11ea-987e-da846d8b318a.png)
 
@@ -16,7 +36,9 @@ Seguido verá el listado de los estudiantes que han realizado el pago del recibo
 
 ![image](https://user-images.githubusercontent.com/58488533/70720117-3a43a900-1cc1-11ea-9255-8fdf12970dea.png)
 
-**3.2** Importe desde la App de Recaudo la información de los estudiantes que han realizado el pago del recibo de Rutas.
+**Importar desde la App de Recaudo los estudiantes que han pagado el recibio de Ruta** 
+
+Importe desde la App de Recaudo la información de los estudiantes que han realizado el pago del recibo de Rutas.
 Para ello ingrese a EvalWeb (para ingresar a EvalWeb, diríjase en el menú a **Iniciar sesión**).
 
 Haga click en el botón de **Operaciones**, que se encuentra en el menú principal.
