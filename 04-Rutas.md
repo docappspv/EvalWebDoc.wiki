@@ -12,7 +12,7 @@ Modifique los campos de **Dirección Recogida AM**, **Barrio Recogida AM**, **Di
 
 Busque a un estudiante e ingrese a la pestaña de **Recibos**.
 
-Allí encontrará un listado con los recibos que se han generado hasta la fecha al estudiante. Si el recibo ya ha sido pagado, en el campo **Fecha de Pago** se registrará al momento de importar desde la App de Recaudolos pagos realizados  la fecha en la que se pago el recibo. 
+Allí encontrará un listado con los recibos que se han generado hasta la fecha al estudiante. Si el recibo ya ha sido pagado, en el campo **Fecha de Pago** se registrará esta al momento de importar desde la App de Recaudo,los pagos realizados por un estudiante. 
 
 ![imagen](https://user-images.githubusercontent.com/58488533/70753114-0472e480-1d02-11ea-9bdb-f8981dc5d684.png)
 
