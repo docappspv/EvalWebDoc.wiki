@@ -1,4 +1,5 @@
 **3.1 Importar desde la App de Recaudo**
+
 Importe desde la App de Recaudo la información de los estudiantes que han realizado el pago del recibo de Rutas.
 Para ello ingrese a EvalWeb (para ingresar a EvalWeb, diríjase en el menú a **Iniciar sesión**).
 
@@ -20,6 +21,7 @@ Si deja el campo del número del mes en vacio, importará los pagos de todos los
 ![image](https://user-images.githubusercontent.com/58488533/70713869-f2b72000-1cb4-11ea-8cfa-e688a8ed4937.png)
 
 **3.2 Ver listado de estudiantes que han pagado el recibo de Ruta**
+
 Para revisar el listado de los estudiantes que importó de la App de Recaudo, haga click en botón de **Revisiones**, que se encuentra en el menú principal.
 
 ![image](https://user-images.githubusercontent.com/58488533/70719092-5ba39580-1cbf-11ea-987e-da846d8b318a.png)
