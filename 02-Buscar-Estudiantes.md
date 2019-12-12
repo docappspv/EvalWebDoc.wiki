@@ -8,7 +8,7 @@ Busque al estudiante por alguno(s) de los parámetros proporcionados, seguido ha
 
 Seguido haga click en el botón ![imagen](https://user-images.githubusercontent.com/58488533/70748289-ba850100-1cf7-11ea-8b19-348f288c5bb0.png), para ver la información del estudiante.
 
-![imagen](https://user-images.githubusercontent.com/58488533/70748998-33d12380-1cf9-11ea-9b71-2596eb295eaf.png)
+![imagen](https://user-images.githubusercontent.com/58488533/70751099-b8be3c00-1cfd-11ea-9e3f-a1bbd568fb1c.png)
 
 
  
