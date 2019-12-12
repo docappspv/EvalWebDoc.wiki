@@ -37,5 +37,8 @@ Al cargar los datos verá una advertencia, recordando que para mantener actualiz
 ![image](https://user-images.githubusercontent.com/58488533/70719870-cacdb980-1cc0-11ea-9b0c-26480f9a3d83.png)
 
 Seguido verá el listado de los estudiantes que han realizado el pago del recibo de Ruta.
+Encontrará información respecto a la información del estudiante, sus padres y acudiente, el lugar de recogida del estudiante (dirección y barrio) y la ruta a la que se ha asignado el estudiante.
 
 ![image](https://user-images.githubusercontent.com/58488533/70720117-3a43a900-1cc1-11ea-9255-8fdf12970dea.png)
+
+![imagen](https://user-images.githubusercontent.com/58488533/70742351-50fef580-1ceb-11ea-9d36-e0b674ecb477.png)
