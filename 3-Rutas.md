@@ -32,7 +32,7 @@ Seguido seleccione el tipo **Rutas** y la revisión **Listado Pagos de Ruta**
 
 ![image](https://user-images.githubusercontent.com/58488533/70719738-893d0e80-1cc0-11ea-9fc0-3a646fe41649.png)
 
-Al cargar los datos verá una advertencia, recordando que para mantrener actualizado el listado, es necesario realizar el proceso de importar los estudiantes que han pagado el recibo de Ruta, desde la App de Recaudo
+Al cargar los datos verá una advertencia, recordando que para mantener actualizado el listado, es necesario realizar el proceso de importar los estudiantes que han pagado el recibo de Ruta, desde la App de Recaudo
 
 ![image](https://user-images.githubusercontent.com/58488533/70719870-cacdb980-1cc0-11ea-9b0c-26480f9a3d83.png)
 
