@@ -16,7 +16,7 @@ Haga click en el botón ![imagen](https://user-images.githubusercontent.com/5848
 ![image](https://user-images.githubusercontent.com/58488533/70713474-129a1400-1cb4-11ea-80de-7107650fd22f.png)
 
 Indique el tipoRecibo (en este caso mantenga en tipoRecibo: ReciboRuta), y el número de mes del cual requiere importar los pagos.
-Si deja el campo del número del mes en vacio, importará los pagos de todos los meses.
+Si deja el campo del numeroMes en vacio, importará los pagos de todos los meses.
 
 ![image](https://user-images.githubusercontent.com/58488533/70713869-f2b72000-1cb4-11ea-8cfa-e688a8ed4937.png)
 
