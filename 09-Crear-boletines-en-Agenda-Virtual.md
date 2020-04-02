@@ -43,7 +43,7 @@ Puede buscar el boletín de un estudiante, para ello haga click en la petaña de
 
 Haga click en el ícono ![imagen](https://user-images.githubusercontent.com/58488533/78302420-6305dd80-7500-11ea-92e8-c88edb7d1f84.png) para ver un informe de los boletines de notas que han sido cargados al estudiante.
 
-![imagen](https://user-images.githubusercontent.com/58488533/78302324-2a660400-7500-11ea-86f3-51350c23a160.png)
+![imagen](https://user-images.githubusercontent.com/58488533/78302941-68175c80-7501-11ea-864b-bc93f720ff5b.png)
 
 Puede ver en la agenda o descargar los boletines de notas que han sido cargados a un estudiante.
 
