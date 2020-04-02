@@ -36,3 +36,15 @@ Puede ver los archivos subidos por grupos, haciendo click en el ícono ![imagen]
 ![imagen](https://user-images.githubusercontent.com/58488533/78294980-f3d4bd00-74f0-11ea-822b-d39e4db28e9c.png)
 
 ![imagen](https://user-images.githubusercontent.com/58488533/78298398-d6efb800-74f7-11ea-8104-e86c83672699.png)
+
+Puede buscar el boletín de un estudiante, para ello haga click en la petaña de buscar estudiantes, seguido busque al estudiante por alguno de los parámetros proporcionados.
+
+![imagen](https://user-images.githubusercontent.com/58488533/78301955-84b29500-74ff-11ea-90d4-76a0fd56bdc7.png)
+
+Haga click en el ícono ![imagen](https://user-images.githubusercontent.com/58488533/78302420-6305dd80-7500-11ea-92e8-c88edb7d1f84.png) para ver un informe de los boletines de notas que han sido cargados al estudiante.
+
+![imagen](https://user-images.githubusercontent.com/58488533/78302324-2a660400-7500-11ea-86f3-51350c23a160.png)
+
+Puede ver en la agenda o descargar los boletines de notas que han sido cargados a un estudiante.
+
+![imagen](https://user-images.githubusercontent.com/58488533/78302589-b2e4a480-7500-11ea-94a1-a0661e2ee7a5.png)
