@@ -31,7 +31,7 @@ Seleccione los archivos descargados previamente de Evalweb y haga click en Subir
 
 ![imagen](https://user-images.githubusercontent.com/58488533/78294240-a0ae3a80-74ef-11ea-967f-d345788928e0.png)
 
-Puede ver los archivos subidos por grupos, haciendo click en el ìcono ![imagen](https://user-images.githubusercontent.com/58488533/78295134-3e563980-74f1-11ea-882c-9bbd5a2b4b65.png) 
+Puede ver los archivos subidos por grupos, haciendo click en el ícono ![imagen](https://user-images.githubusercontent.com/58488533/78295134-3e563980-74f1-11ea-882c-9bbd5a2b4b65.png) 
 
 ![imagen](https://user-images.githubusercontent.com/58488533/78294980-f3d4bd00-74f0-11ea-822b-d39e4db28e9c.png)
 
