@@ -12,7 +12,7 @@ Diligencie los campos correspondientes a la información del estudiante, tenga e
 - Si el estudiante es antigüo en el colegio y sabe el grupo en el que estará, es recomendable colocarlo.
 - Si el estudiante no cuenta con un correo electrónico, el campo *Email* puede quedar sin información.
 
-![image](https://user-images.githubusercontent.com/58488533/70355433-15be7b80-1840-11ea-84e3-bbac5ae9b34d.png)
+![image](https://user-images.githubusercontent.com/58488533/98392143-9922b700-2025-11eb-95e5-2c4cda48c429.png)
 
 Diligencie los campos correspondientes a la información de los padres del estudiante, tenga en cuenta que los correos de los padres deben ser diferentes. Seguido haga click en en el botón de **Aceptar**.
 
