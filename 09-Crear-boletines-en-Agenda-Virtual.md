@@ -3,9 +3,10 @@ En la barra superior haga click en **Informes**, seguido en **Generar boletines*
 
 ![imagen](https://user-images.githubusercontent.com/58488533/78271699-17d4d600-74d2-11ea-9bf4-92e23abd7942.png)
 
-Seleccione el periodo, la opción **Sí** en *Archivo por Estudiante* y los grupos a los cuales vaya a generar los boletines, seguido haga click en el boton **Generar**.
+Seleccione el periodo, la opción **Sí** en *Archivo por Estudiante* y en *Actualizar app/agenda* y los grupos a los cuales vaya a generar los boletines, seguido haga click en el botón **Generar**.
 
-![imagen](https://user-images.githubusercontent.com/58488533/78297631-8e36ff80-74f5-11ea-97ad-1bf17a3b8e8d.png)
+![image](https://user-images.githubusercontent.com/54595409/121604204-b8485380-ca0f-11eb-94b5-e9318bb30882.png)
+
 
 Se generarán los archivos de los grupos selecciondos en la cola de peticiones, desde allí puede descargarlos, haciendo click en Descargar.
 
