@@ -7,8 +7,7 @@ Seleccione el periodo, la opción **Sí** en *Archivo por Estudiante* y en *Actu
 
 ![image](https://user-images.githubusercontent.com/54595409/121604204-b8485380-ca0f-11eb-94b5-e9318bb30882.png)
 
-
-Se generarán los archivos de los grupos selecciondos en la cola de peticiones, desde allí puede descargarlos, haciendo click en Descargar.
+Se generarán los archivos de los grupos seleccionados en la cola de peticiones, desde allí puede descargarlos, haciendo click en Descargar.
 
 ![imagen](https://user-images.githubusercontent.com/58488533/78295224-68a7f700-74f1-11ea-8e78-ae958c1c8e48.png)
 
