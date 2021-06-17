@@ -10,7 +10,7 @@ Tenga en cuenta al diligenciar los datos, que es obligatorio diligenciar el nomb
 
 ![image](https://user-images.githubusercontent.com/54595409/122417647-414f1580-cf4f-11eb-9127-d268b81cd843.png)
 
-<br> Puede seleccionar en *Tipo de Paz y Salvo* **Cartera Evalweb* o **Recaudo VPS**<br>
+<br> Puede seleccionar en *Tipo de Paz y Salvo* **Cartera Evalweb** o **Recaudo VPS**<br>
 - **Cartera Evalweb**, esta opción tomará la información registrada de los estudiantes respecto a si se encuentran o no al día en la cartera, para registrar esta información ingrese a Evalweb en **Revisiones** seleccione **Tipo: Matriculas** y **Revisión: Cartera Por Grupos** y desmarque del campo **Cartera al Día** a aquellos estudiantes que no se encuentren al día con la cartera.
 
 ![image](https://user-images.githubusercontent.com/54595409/122405668-d9e09800-cf45-11eb-8734-1fe19b7cbf38.png)
