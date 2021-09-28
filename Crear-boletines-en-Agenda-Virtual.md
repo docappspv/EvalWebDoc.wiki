@@ -31,15 +31,21 @@ Aquellos estudiantes que no se encuentren al día con las pensiones al mes confi
 
 ![image](https://user-images.githubusercontent.com/54595409/122428133-47e18b00-cf57-11eb-9b33-f493bbe9ed33.png)
 
+## Desbloquear boletines
+
 Puede activar la visibilidad del boletín a estudiantes que no se encuentren al día (con la cartera, para el caso de la Cartera Evalweb o con el mes configurado, para el caso de Recaudo VPS), para ello digite los códigos separados por "*,*" en el campo **(Opcional) Códigos Autorizados**
 
 ![image](https://user-images.githubusercontent.com/54595409/122465147-5b9fe800-cf7d-11eb-9791-fdf215716568.png)
+
+## Bloquear boletines
 
 Puede inactivar la visibilidad del boletín a estudiantes que se encuentren al día (con la cartera, para el caso de la Cartera Evalweb o con el mes configurado, para el caso de Recaudo VPS), dado que cuentan con alguna condición diferente al pago de cartera para el descargue del reporte de notas, para ello digite los códigos separados por "*,*" en el campo **(Opcional) Códigos No Autorizados**, también puede configurar el mensaje para los estudiantes no autorizados.
 
 ![image](https://user-images.githubusercontent.com/54595409/122464775-dcaaaf80-cf7c-11eb-9699-2ff00bd792ef.png)
 
 ![image](https://user-images.githubusercontent.com/54595409/122464800-e2a09080-cf7c-11eb-8d7f-30c9ca3b46b2.png)
+
+## Cruce contra asistencia a reunión
 
 Si el módulo de Crecimiento esta activo, se debe marcar la asistencia a reunión para poder descargar el boletín.
 
@@ -48,6 +54,8 @@ Si el módulo de Crecimiento esta activo, se debe marcar la asistencia a reunió
 Puede configurar un mensaje, si no se asiste a la reunión para la entrega del boletín.
 
 ![image](https://user-images.githubusercontent.com/54595409/122464928-049a1300-cf7d-11eb-96aa-d5c78646d411.png)
+
+## Generación de boletines
 
 Una vez configurado el módulo en la Agenda Virtual, ingrese a Evalweb.<br><br>
 En la barra superior haga click en **Informes**, seguido en **Generar boletines**. 
@@ -61,6 +69,8 @@ Seleccione el periodo, la opción **Sí** en *Archivo por Estudiante* y en *Actu
 Se generarán los archivos de los grupos seleccionados en la cola de peticiones, desde allí puede descargarlos, haciendo click en Descargar.
 
 ![imagen](https://user-images.githubusercontent.com/58488533/78295224-68a7f700-74f1-11ea-8e78-ae958c1c8e48.png)
+
+## Revisión de Boletines
 
 Una vez generado los boletines, puede realizar la revisión de los mismos desde la Agenda Virtual, para ello ingrese al módulo de boletines en a la tab de **Buscar Estudiantes**, busque a los estudiantes por alguno de los parámetros proporcionados y haga clic en el ícono de la carpeta
 
