@@ -8,4 +8,5 @@
 <a href="https://github.com/docappspv/EvalWebDoc/wiki/Crear-un-%C3%81rea">Crear un Área</a><br>
 <a href="https://github.com/docappspv/EvalWebDoc/wiki/Crear-Planes-de-Estudio">Crear Planes de Estudio</a><br>
 <a href="https://github.com/docappspv/EvalWebDoc/wiki/Crear-boletines-en-Agenda-Virtual">Crear Boletines en Agenda Virtual</a><br>
-<a href="https://github.com/docappspv/EvalWebDoc/wiki/Asistente-de-Promociones">Asistene de Promociones</a><br>
+<a href="https://github.com/docappspv/EvalWebDoc/wiki/Asistente-de-Promociones">Asistente de Promociones</a><br>
+<a href="https://github.com/docappspv/EvalWebDoc/wiki/Google:-Acceso-bloqueado,-al-iniciar-sesi%C3%B3n-con-correo">Google: Acceso Bloqueado</a><br>
