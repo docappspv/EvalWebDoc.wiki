@@ -7,7 +7,7 @@ Hacer click el Solicitar Acceso
 
 Iniciar sesión con el administrador de google del colegio en https://admin.google.com
 
-![image](https://github.com/docappspv/EvalWebDoc/assets/757749/bc20313f-c749-44b3-984a-d2d0add69e73)
+![image](https://github.com/docappspv/EvalWebDoc/assets/757749/facf7234-0150-4790-ac18-d14cfb253136)
 
 En la página principal hacer click en Revisar Apps
 
